@@ -2,6 +2,8 @@
 
 Classic Snake on a small clay planet, seen from above. Built with three.js and the [claymation](https://github.com/fournarin/claymation) kit.
 
+**Play it at [snake.fletcherstuart.com](https://snake.fletcherstuart.com)**
+
 ## Change it
 
 | File | What is in it |
