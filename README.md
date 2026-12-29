@@ -2,23 +2,6 @@
 
 Classic Snake on a small clay planet, seen from above. Built with three.js and the [claymation](https://github.com/fournarin/claymation) kit.
 
-## Run it
-
-Needs Node 22 or newer. There is nothing to install.
-
-    npm start      # http://localhost:5173
-    npm test       # the rules
-
-## Put it on your domain
-
-Upload **everything inside `site/`** to your web host. It is plain static files: no build step, no server code, and nothing loaded from other sites. It works at the root of a domain or in a subfolder, and must be served over http(s), not opened as a file.
-
-- **Netlify or Cloudflare Pages:** drag the `site` folder onto a new project, then add your domain in its settings.
-- **Vercel or a git-connected host:** no build command, output directory `site`.
-- **cPanel or FTP:** copy the contents of `site/` into `public_html/`.
-
-For link previews, change `og:image` in `site/index.html` to the full address, for example `https://your-domain.com/og.jpg`.
-
 ## Change it
 
 | File | What is in it |
